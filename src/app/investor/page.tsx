@@ -194,6 +194,78 @@ export default function InvestorPitchPage() {
           </div>
         </section>
 
+        {/* PROTOTYPE DEMO LINKS */}
+        <section className="mb-32">
+          <h2 className="text-3xl font-black mb-8">Live Prototype Tour</h2>
+          <p className="text-white/50 mb-8 max-w-2xl">Use these links during the pitch to instantly jump into our high-fidelity modules.</p>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <Link href="/" className="group flex justify-between items-center bg-white/[0.02] border border-white/[0.05] p-5 rounded-2xl hover:border-cyber-lime/50 transition-colors">
+              <div>
+                <span className="text-white/40 text-xs font-bold uppercase tracking-widest block mb-1">1. The Hook</span>
+                <span className="text-lg font-bold text-white group-hover:text-cyber-lime transition-colors">Premium Landing Page</span>
+              </div>
+              <ArrowRight className="w-5 h-5 text-white/30 group-hover:text-cyber-lime group-hover:translate-x-1 transition-all" />
+            </Link>
+
+            <Link href="/onboarding" className="group flex justify-between items-center bg-white/[0.02] border border-white/[0.05] p-5 rounded-2xl hover:border-hyper-pink/50 transition-colors">
+              <div>
+                <span className="text-white/40 text-xs font-bold uppercase tracking-widest block mb-1">2. The Velvet Rope</span>
+                <span className="text-lg font-bold text-white group-hover:text-hyper-pink transition-colors">Friction Onboarding & Waitlist</span>
+              </div>
+              <ArrowRight className="w-5 h-5 text-white/30 group-hover:text-hyper-pink group-hover:translate-x-1 transition-all" />
+            </Link>
+
+            <Link href="/admin" className="group flex justify-between items-center bg-white/[0.02] border border-white/[0.05] p-5 rounded-2xl hover:border-electric-violet/50 transition-colors">
+              <div>
+                <span className="text-white/40 text-xs font-bold uppercase tracking-widest block mb-1">3. The Engine</span>
+                <span className="text-lg font-bold text-white group-hover:text-electric-violet transition-colors">Admin Dashboard & Analytics</span>
+              </div>
+              <ArrowRight className="w-5 h-5 text-white/30 group-hover:text-electric-violet group-hover:translate-x-1 transition-all" />
+            </Link>
+
+            <Link href="/feed" className="group flex justify-between items-center bg-white/[0.02] border border-white/[0.05] p-5 rounded-2xl hover:border-cyber-lime/50 transition-colors">
+              <div>
+                <span className="text-white/40 text-xs font-bold uppercase tracking-widest block mb-1">4. The Core Loop</span>
+                <span className="text-lg font-bold text-white group-hover:text-cyber-lime transition-colors">8 PM Drop Scarcity Feed</span>
+              </div>
+              <ArrowRight className="w-5 h-5 text-white/30 group-hover:text-cyber-lime group-hover:translate-x-1 transition-all" />
+            </Link>
+
+            <Link href="/profile/edit" className="group flex justify-between items-center bg-white/[0.02] border border-white/[0.05] p-5 rounded-2xl hover:border-hyper-pink/50 transition-colors">
+              <div>
+                <span className="text-white/40 text-xs font-bold uppercase tracking-widest block mb-1">5. The Secret Sauce</span>
+                <span className="text-lg font-bold text-white group-hover:text-hyper-pink transition-colors">Bento Box Drag-n-Drop</span>
+              </div>
+              <ArrowRight className="w-5 h-5 text-white/30 group-hover:text-hyper-pink group-hover:translate-x-1 transition-all" />
+            </Link>
+
+            <Link href="/inbox" className="group flex justify-between items-center bg-white/[0.02] border border-white/[0.05] p-5 rounded-2xl hover:border-electric-violet/50 transition-colors">
+              <div>
+                <span className="text-white/40 text-xs font-bold uppercase tracking-widest block mb-1">6. The Action Center</span>
+                <span className="text-lg font-bold text-white group-hover:text-electric-violet transition-colors">Inbox, Invites & Messages</span>
+              </div>
+              <ArrowRight className="w-5 h-5 text-white/30 group-hover:text-electric-violet group-hover:translate-x-1 transition-all" />
+            </Link>
+
+            <Link href="/events/ticket" className="group flex justify-between items-center bg-white/[0.02] border border-white/[0.05] p-5 rounded-2xl hover:border-cyber-lime/50 transition-colors">
+              <div>
+                <span className="text-white/40 text-xs font-bold uppercase tracking-widest block mb-1">7. The O2O Bridge</span>
+                <span className="text-lg font-bold text-white group-hover:text-cyber-lime transition-colors">Holographic Offline Ticket Pass</span>
+              </div>
+              <ArrowRight className="w-5 h-5 text-white/30 group-hover:text-cyber-lime group-hover:translate-x-1 transition-all" />
+            </Link>
+
+            <Link href="/events/scanner" className="group flex justify-between items-center bg-white/[0.02] border border-white/[0.05] p-5 rounded-2xl hover:border-hyper-pink/50 transition-colors">
+              <div>
+                <span className="text-white/40 text-xs font-bold uppercase tracking-widest block mb-1">8. The Trust Engine</span>
+                <span className="text-lg font-bold text-white group-hover:text-hyper-pink transition-colors">Partner Venue QR Scanner</span>
+              </div>
+              <ArrowRight className="w-5 h-5 text-white/30 group-hover:text-hyper-pink group-hover:translate-x-1 transition-all" />
+            </Link>
+          </div>
+        </section>
+
         {/* CTA */}
         <section className="text-center bg-white/[0.02] border border-white/[0.05] rounded-[40px] p-12 md:p-20 relative overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-t from-cyber-lime/10 to-transparent pointer-events-none" />
